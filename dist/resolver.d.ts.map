@@ -1,0 +1,1 @@
+{"version":3,"file":"resolver.d.ts","sourceRoot":"","sources":["../src/resolver.ts"],"names":[],"mappings":"AAEA,UAAU,QAAQ;IACd,IAAI,EAAC,MAAM,CAAC;IACZ,KAAK,EAAC,MAAM,CAAC;IACb,GAAG,EAAC,MAAM,CAAA;CACb;AAID,eAAO,MAAM,QAAQ;;2BAES,QAAQ,QAAM,GAAG,OAAK,GAAG;;;;;;;8BAqBtB,GAAG,QAAM,GAAG,OAAK,GAAG;;;;8BASzB,GAAG,UAAQ,GAAG,OAAK,GAAG;;;CAOjD,CAAA"}

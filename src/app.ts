@@ -3,6 +3,8 @@ import fastifyFormbody from '@fastify/formbody'
 import dbconnect from './dbconnect'
 import fastify from 'fastify'
 import routes from './route'
+import mercurius from 'mercurius'
+
 
 const app=fastify({logger:true})
 

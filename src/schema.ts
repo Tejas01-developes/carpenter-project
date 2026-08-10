@@ -1,6 +1,11 @@
 import mongoose from "mongoose";
 
 const userschema=new mongoose.Schema({
+userid:{
+type:String,
+required:true,
+unique:true
+},
 
 
 name:{
@@ -14,11 +19,20 @@ email:{
     required:true
 },
 
-age:{
-    type:Number
-},
 phone:{
     type:String
+},
+
+order_id:{
+    type:String,
+    required:true,
+    unique:true
+},
+
+payment:{
+    type:String,
+    enum:['pending','done'],
+    default:"pending"
 }
 
 

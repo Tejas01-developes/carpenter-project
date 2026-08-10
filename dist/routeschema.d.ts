@@ -1,0 +1,2 @@
+export declare const routeschema = "\ntype datatype{\n    name:String,\n    email:String,\n    age:String\n}\n\n\ntype Mutation{\n    postuser(name:String!,email:String!,age:String!):datatype\n}\n\ntype Query{\n    getuserdata:[datatype!]!\n}\n\ntype Subscription{\n    getlive:datatype\n}\n\n";
+//# sourceMappingURL=routeschema.d.ts.map

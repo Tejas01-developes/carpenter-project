@@ -1,24 +1,30 @@
 import mongoose from "mongoose";
 declare const user_collection: mongoose.Model<{
+    userid: string;
     name: string;
     email: string;
-    age?: number | null;
+    order_id: string;
+    payment: "pending" | "done";
     phone?: string | null;
 } & mongoose.DefaultTimestampProps, {}, {}, {
     id: string;
 }, mongoose.Document<unknown, {}, {
+    userid: string;
     name: string;
     email: string;
-    age?: number | null;
+    order_id: string;
+    payment: "pending" | "done";
     phone?: string | null;
 } & mongoose.DefaultTimestampProps, {
     id: string;
 }, {
     timestamps: true;
 }> & Omit<{
+    userid: string;
     name: string;
     email: string;
-    age?: number | null;
+    order_id: string;
+    payment: "pending" | "done";
     phone?: string | null;
 } & mongoose.DefaultTimestampProps & {
     _id: mongoose.Types.ObjectId;
@@ -29,23 +35,29 @@ declare const user_collection: mongoose.Model<{
 }>, mongoose.Schema<any, mongoose.Model<any, any, any, any, any, any, any>, {}, {}, {}, {}, {
     timestamps: true;
 }, {
+    userid: string;
     name: string;
     email: string;
-    age?: number | null;
+    order_id: string;
+    payment: "pending" | "done";
     phone?: string | null;
 } & mongoose.DefaultTimestampProps, mongoose.Document<unknown, {}, {
+    userid: string;
     name: string;
     email: string;
-    age?: number | null;
+    order_id: string;
+    payment: "pending" | "done";
     phone?: string | null;
 } & mongoose.DefaultTimestampProps, {
     id: string;
 }, Omit<mongoose.DefaultSchemaOptions, "timestamps"> & {
     timestamps: true;
 }> & Omit<{
+    userid: string;
     name: string;
     email: string;
-    age?: number | null;
+    order_id: string;
+    payment: "pending" | "done";
     phone?: string | null;
 } & mongoose.DefaultTimestampProps & {
     _id: mongoose.Types.ObjectId;
@@ -54,9 +66,11 @@ declare const user_collection: mongoose.Model<{
 }, "id"> & mongoose.HydratedDocumentOverrides<{
     id: string;
 }>, unknown, {
+    userid: string;
     name: string;
     email: string;
-    age?: number | null;
+    order_id: string;
+    payment: "pending" | "done";
     phone?: string | null;
     createdAt: NativeDate;
     updatedAt: NativeDate;
@@ -65,9 +79,11 @@ declare const user_collection: mongoose.Model<{
 } & {
     __v: number;
 }>, {
+    userid: string;
     name: string;
     email: string;
-    age?: number | null;
+    order_id: string;
+    payment: "pending" | "done";
     phone?: string | null;
     createdAt: NativeDate;
     updatedAt: NativeDate;

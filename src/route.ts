@@ -1,8 +1,10 @@
 import fastify, { FastifyInstance } from 'fastify';
-import { getdata } from './controller';
+import { registerslot, verifypayment } from './controller';
+
 
 export const routes=(fastify:FastifyInstance)=>{
-    fastify.post("/",getdata)
+    fastify.post("/",registerslot),
+    fastify.post("/verify",verifypayment)
 }
 
 export default routes

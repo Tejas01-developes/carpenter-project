@@ -5,6 +5,11 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 const mongoose_1 = __importDefault(require("mongoose"));
 const userschema = new mongoose_1.default.Schema({
+    userid: {
+        type: String,
+        required: true,
+        unique: true
+    },
     name: {
         type: String,
         required: true
@@ -14,11 +19,18 @@ const userschema = new mongoose_1.default.Schema({
         unique: true,
         required: true
     },
-    age: {
-        type: Number
-    },
     phone: {
         type: String
+    },
+    order_id: {
+        type: String,
+        required: true,
+        unique: true
+    },
+    payment: {
+        type: String,
+        enum: ['pending', 'done'],
+        default: "pending"
     }
 }, { timestamps: true });
 const user_collection = mongoose_1.default.model("users", userschema);
